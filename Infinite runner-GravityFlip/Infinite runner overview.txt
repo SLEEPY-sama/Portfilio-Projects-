@@ -1,0 +1,30 @@
+Flipfall: Yami
+Flip gravity. Dodge spikes. Survive the chaos.
+1. Project Hero and Overview
+Flipfall: Yami is a neon-themed endless runner developed using Unity and C#. The game puts players in control of a small cube navigating a dangerous environment filled with spikes and obstacles. Its central mechanic allows players to flip gravity with a single tap, click, or keyboard input, switching between the upper and lower surfaces to avoid hazards.
+
+The game starts at a manageable pace, but its speed gradually increases, making survival more challenging as players progress. With responsive controls, meme-inspired reactions, occasional bonus power-ups, and a high-score system, Flipfall: Yami focuses on creating a fast-paced arcade experience that encourages players to keep trying for a better run.
+2. Project Information and Technology
+Flipfall: Yami is a 2D-style arcade endless runner developed in Unity using C#. It features gravity-switching gameplay, dynamically spawning obstacles, increasing movement speed, score tracking, and responsive input controls. The game is designed around short, repeatable gameplay sessions where player reflexes and timing determine survival.
+
+Technology stack: Unity, C#, Gravity Switching Mechanics, Obstacle Spawning, Game Physics, Input Handling, Score System.
+3. Screenshots and Gallery
+The gallery should highlight the neon visual style, player character, gravity-flipping mechanic, obstacle layouts, and gameplay at increasing speeds. A short gameplay clip or embedded playable build would be particularly valuable here because the core mechanic is much easier to understand in motion than through static screenshots.
+4. Project Architecture
+The gameplay revolves around a continuous runner system where the player must navigate obstacles while gravity changes direction on command. Player input triggers the gravity-flipping mechanic, allowing movement between opposing surfaces. An obstacle spawning system introduces hazards during gameplay, while the increasing speed progressively raises the difficulty. A scoring system tracks player performance, and bonus power-ups introduce occasional gameplay variations.
+5. Challenges and Solutions
+The main gameplay challenge was building a gravity-flipping mechanic that feels responsive while remaining challenging to control. The game addresses this through simple input methods that allow players to switch gravity using a tap, click, or spacebar press. Another important design consideration was maintaining difficulty throughout an endless run. Increasing gameplay speed and continuously introducing obstacles create a gradual escalation in challenge. The combination of high-score tracking and occasional bonus power-ups adds variety and encourages replayability.
+6. Technical Implementation
+The game was developed using Unity and C#. Its central mechanic allows the player to switch gravity direction through keyboard, mouse, or touch input. An obstacle spawning system introduces spikes and other hazards into the player's path. The gameplay speed increases over time, creating progressively harder survival conditions. A scoring system records player performance, while bonus power-ups provide occasional advantages during a run. The game also includes performance-based meme reactions that add personality to the arcade experience.
+7. Integrations and Tools
+Unity was used as the primary game development engine, with C# handling gameplay logic and mechanics. The project uses Unity's input handling and physics capabilities to support gravity switching, player movement, and obstacle interactions. The game is distributed through itch.io, with a Discord community available for player feedback, bug reports, and high-score sharing.
+8. Results and Learnings
+Flipfall: Yami demonstrates the implementation of a distinctive arcade mechanic within an endless runner format. Developing the project provided practical experience with gameplay programming, gravity manipulation, obstacle spawning, difficulty progression, scoring systems, and responsive player controls. It also offered experience designing replayable gameplay loops where a simple core mechanic creates increasing difficulty and encourages repeated attempts.
+9. Related Projects and Links
+Flipfall: Yami belongs to the Game Development and Arcade Experiences category of my portfolio. It demonstrates my experience developing gameplay mechanics, physics-based interactions, and fast-paced arcade systems using Unity and C#.
+
+Play the game: Flipfall: Yami on itch.io
+
+Community: Join the Discord server
+
+Project status: Playable game.

@@ -130,7 +130,10 @@
             <h3>Chhala — Horror Walk Simulation</h3>
             <p>A psychological horror walk simulator focused on atmosphere and environmental storytelling. Gameplay systems include enemy AI using finite state machines and pathfinding.</p>
             <div class="tag-list"><span>Unity</span><span>C#</span><span>Enemy AI</span><span>Pathfinding</span><span>Horror</span></div>
-            <a class="text-link" href="https://sleepygod17.itch.io/chhala" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
+            <div class="card-links">
+              <a class="text-link" href="https://sleepygod17.itch.io/chhala" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
+              <button class="text-link modal-trigger" data-modal="chhala">View case study <b>↗</b></button>
+            </div>
           </div>
         </article>
 
@@ -152,7 +155,9 @@
             <h3>Infinite Runner — Gravity Flip</h3>
             <p>An endless-runner prototype built around a gravity-switching mechanic, obstacle spawning, responsive controls and score progression.</p>
             <div class="tag-list"><span>Unity</span><span>C#</span><span>Physics</span><span>Procedural Obstacles</span></div>
-            <span class="private-note">Public playable link to be added</span>
+            <div class="card-links">
+              <button class="text-link modal-trigger" data-modal="infiniterunner">View case study <b>↗</b></button>
+            </div>
           </div>
         </article>
 
@@ -937,6 +942,462 @@
         <div class="related-projects">
           <a class="related-item glass text-link" href="https://play.google.com/store/apps/details?id=com.rentmate.manage" target="_blank" rel="noopener">Google Play Store <b>↗</b></a>
           <a class="related-item glass text-link" href="https://github.com/SLEEPY-sama/Rentmare" target="_blank" rel="noopener">GitHub Repository <b>↗</b></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Chhala Modal ── -->
+  <div class="modal-overlay" id="modal-chhala" role="dialog" aria-modal="true" aria-labelledby="chhala-title">
+    <div class="modal-box glass">
+      <button class="modal-close" aria-label="Close">×</button>
+
+      <!-- Hero -->
+      <div class="modal-hero">
+        <div class="modal-hero-art art-unity"><div class="unity-cube">◇</div></div>
+        <div class="modal-hero-copy">
+          <span class="work-tag">PLAYABLE BUILD</span>
+          <h2 id="chhala-title">Chhala: Woods of Silence</h2>
+          <p>A psychological horror walk simulator where a Forest Department intern enters a remote forest for what seems like an ordinary job — only for the forest to begin behaving strangely. Players perform routine tasks while questioning whether the environment around them can be trusted.</p>
+          <div class="tag-list">
+            <span>Unity</span><span>C#</span><span>Finite State Machines</span><span>Enemy AI</span><span>Pathfinding</span><span>3D Game Dev</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="modal-tabs">
+        <button class="mtab active" data-tab="ch-overview">Overview</button>
+        <button class="mtab" data-tab="ch-screenshots">Screenshots</button>
+        <button class="mtab" data-tab="ch-architecture">Architecture</button>
+        <button class="mtab" data-tab="ch-challenges">Challenges</button>
+        <button class="mtab" data-tab="ch-results">Results</button>
+      </div>
+
+      <!-- Overview -->
+      <div class="modal-tab-content active" data-content="ch-overview">
+        <div class="modal-two-col">
+          <div>
+            <p class="modal-section-label">PROJECT INFO</p>
+            <div class="modal-info-grid">
+              <div class="modal-info-item"><span>Type</span><strong>Single-Player Psychological Horror Game</strong></div>
+              <div class="modal-info-item"><span>Genre</span><strong>Horror Walk Simulator</strong></div>
+              <div class="modal-info-item"><span>Engine</span><strong>Unity</strong></div>
+              <div class="modal-info-item"><span>Language</span><strong>C#</strong></div>
+              <div class="modal-info-item"><span>Status</span><strong>Playable Game Demo</strong></div>
+            </div>
+          </div>
+          <div>
+            <p class="modal-section-label">TECH STACK</p>
+            <div class="modal-tech-group">
+              <div class="modal-tech-row"><span class="modal-tech-label">Engine</span><div class="tag-list"><span>Unity</span><span>C#</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">AI Systems</span><div class="tag-list"><span>Finite State Machines</span><span>Enemy AI</span><span>Pathfinding</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Design</span><div class="tag-list"><span>Environmental Storytelling</span><span>Atmospheric Design</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Type</span><div class="tag-list"><span>3D Game Development</span><span>First-Person</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="modal-section-label" style="margin-top:28px">KEY FEATURES</p>
+        <div class="modal-features-grid">
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F9E0;</span>
+            <h4>Psychological Horror</h4>
+            <p>Horror through environmental deception — the forest imitates familiar things, turning ordinary exploration into a tense, unsettling experience.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F916;</span>
+            <h4>Enemy AI (FSM)</h4>
+            <p>Enemy behaviour implemented using finite state machines to manage different behavioural states and transitions in a structured, maintainable way.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F9ED;</span>
+            <h4>Pathfinding</h4>
+            <p>Pathfinding systems support enemy navigation through the 3D forest environment, enabling dynamic movement and pursuit behaviour.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F333;</span>
+            <h4>Environmental Storytelling</h4>
+            <p>The narrative is communicated through the environment itself — atmospheric design and world details build the story without explicit exposition.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F526;</span>
+            <h4>Gameplay Interactions</h4>
+            <p>Players maintain generators and light campfires as part of routine tasks, grounding the horror in ordinary activities that become increasingly tense.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F3A8;</span>
+            <h4>Atmospheric Design</h4>
+            <p>Lighting, sound, and environmental composition work together to create an immersive psychological horror atmosphere throughout the experience.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screenshots -->
+      <div class="modal-tab-content" data-content="ch-screenshots">
+        <p class="modal-section-label">GAME GALLERY</p>
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <img class="gallery-main-img" src="assets/chhala/Screenshot 2026-03-25 234659.png" alt="Chhala screenshot" />
+            <div class="gallery-caption">Forest Environment</div>
+          </div>
+          <div class="gallery-thumbs">
+            <img class="gallery-thumb active" src="assets/chhala/Screenshot 2026-03-25 234659.png" data-caption="Forest Environment" alt="Forest Environment" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 234717.png" data-caption="Atmospheric Lighting" alt="Atmospheric Lighting" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 234849.png" data-caption="Gameplay Area" alt="Gameplay Area" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 234903.png" data-caption="Environmental Detail" alt="Environmental Detail" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235057.png" data-caption="Horror Atmosphere" alt="Horror Atmosphere" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235121.png" data-caption="Forest Path" alt="Forest Path" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235213.png" data-caption="Night Scene" alt="Night Scene" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235242.png" data-caption="Campfire Interaction" alt="Campfire Interaction" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235250.png" data-caption="Generator Area" alt="Generator Area" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235415.png" data-caption="Enemy Encounter" alt="Enemy Encounter" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-25 235430.png" data-caption="Deep Forest" alt="Deep Forest" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 081429.png" data-caption="Early Build" alt="Early Build" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 093436.png" data-caption="Environment Build" alt="Environment Build" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 093520.png" data-caption="Scene Layout" alt="Scene Layout" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 095731.png" data-caption="Lighting Setup" alt="Lighting Setup" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 095753.png" data-caption="Gameplay View" alt="Gameplay View" />
+            <img class="gallery-thumb" src="assets/chhala/Screenshot 2026-03-03 100030.png" data-caption="Forest Detail" alt="Forest Detail" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Architecture -->
+      <div class="modal-tab-content" data-content="ch-architecture">
+        <p class="modal-section-label">GAME ARCHITECTURE</p>
+        <div class="arch-diagram">
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">PLAYER LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-walk"></i><span>First-Person</span><small>Exploration</small></div>
+              <div class="arch-node"><i class="bx bx-joystick"></i><span>Interactions</span><small>Generators · Campfires</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ Game Systems</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">AI LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-git-branch"></i><span>Finite State Machine</span><small>Enemy Behaviour States</small></div>
+              <div class="arch-node"><i class="bx bx-map"></i><span>Pathfinding</span><small>Enemy Navigation</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ World Design</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">ENVIRONMENT LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-landscape"></i><span>3D Forest</span><small>Environmental Storytelling</small></div>
+              <div class="arch-node"><i class="bx bx-sun"></i><span>Atmosphere</span><small>Lighting · Sound</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">GAMEPLAY SYSTEMS</p>
+        <div class="db-entities">
+          <span class="db-entity">Enemy AI (FSM)</span>
+          <span class="db-entity">Pathfinding</span>
+          <span class="db-entity">First-Person Controller</span>
+          <span class="db-entity">Generator Interaction</span>
+          <span class="db-entity">Campfire Interaction</span>
+          <span class="db-entity">Environmental Storytelling</span>
+          <span class="db-entity">Atmospheric Lighting</span>
+          <span class="db-entity">Horror Atmosphere</span>
+        </div>
+      </div>
+
+      <!-- Challenges -->
+      <div class="modal-tab-content" data-content="ch-challenges">
+        <p class="modal-section-label">CHALLENGES &amp; SOLUTIONS</p>
+        <div class="challenges-list">
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Creating Horror Without Direct Confrontation</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Creating an unsettling horror atmosphere without relying entirely on direct enemy confrontation — the game needed to feel threatening even during ordinary exploration.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Used environmental storytelling and the concept of a forest that imitates familiar elements, making the environment itself the source of unease rather than just the enemy.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Enemy Behaviour &amp; Navigation</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Implementing enemy behaviour that felt believable and threatening while remaining manageable to develop and maintain across different game states.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Used finite state machines to organize enemy behavioural states and transitions in a structured way, combined with pathfinding systems for navigation through the 3D environment.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="modal-tab-content" data-content="ch-results">
+        <p class="modal-section-label">RESULTS &amp; LEARNINGS</p>
+        <div class="learnings-grid">
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F3AE;</span>
+            <h4>Playable Horror Experience</h4>
+            <p>Successfully developed and published a playable psychological horror game demo, combining gameplay systems and atmospheric design into a cohesive experience.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F916;</span>
+            <h4>Enemy AI with FSM</h4>
+            <p>Gained practical experience implementing enemy AI using finite state machines, understanding how to structure behaviour states and transitions for game characters.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F3AD;</span>
+            <h4>Atmosphere &amp; Storytelling</h4>
+            <p>Learned how technical gameplay systems and environmental presentation work together — how lighting, sound, and world design can communicate narrative without explicit text.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F527;</span>
+            <h4>Systems Integration</h4>
+            <p>Developed experience combining player controls, AI systems, environmental interactions, and atmospheric design into a unified gameplay experience.</p>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">LINKS</p>
+        <div class="related-projects">
+          <a class="related-item glass text-link" href="https://sleepygod17.itch.io/chhala" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Infinite Runner Modal ── -->
+  <div class="modal-overlay" id="modal-infiniterunner" role="dialog" aria-modal="true" aria-labelledby="ir-title">
+    <div class="modal-box glass">
+      <button class="modal-close" aria-label="Close">×</button>
+
+      <!-- Hero -->
+      <div class="modal-hero">
+        <div class="modal-hero-art art-vision"><div class="unity-cube" style="font-size:70px">↯</div></div>
+        <div class="modal-hero-copy">
+          <span class="work-tag">PLAYABLE GAME</span>
+          <h2 id="ir-title">Flipfall: Yami — Flip Gravity. Dodge Spikes. Survive.</h2>
+          <p>A neon-themed endless runner where players control a small cube navigating a dangerous environment filled with spikes. A single tap flips gravity, switching between upper and lower surfaces to avoid hazards. Speed increases over time, making survival progressively harder.</p>
+          <div class="tag-list">
+            <span>Unity</span><span>C#</span><span>Gravity Switching</span><span>Obstacle Spawning</span><span>Score System</span><span>Input Handling</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="modal-tabs">
+        <button class="mtab active" data-tab="ir-overview">Overview</button>
+        <button class="mtab" data-tab="ir-screenshots">Screenshots</button>
+        <button class="mtab" data-tab="ir-architecture">Architecture</button>
+        <button class="mtab" data-tab="ir-challenges">Challenges</button>
+        <button class="mtab" data-tab="ir-results">Results</button>
+      </div>
+
+      <!-- Overview -->
+      <div class="modal-tab-content active" data-content="ir-overview">
+        <div class="modal-two-col">
+          <div>
+            <p class="modal-section-label">PROJECT INFO</p>
+            <div class="modal-info-grid">
+              <div class="modal-info-item"><span>Type</span><strong>2D Arcade Endless Runner</strong></div>
+              <div class="modal-info-item"><span>Engine</span><strong>Unity</strong></div>
+              <div class="modal-info-item"><span>Language</span><strong>C#</strong></div>
+              <div class="modal-info-item"><span>Status</span><strong>Playable Game</strong></div>
+              <div class="modal-info-item"><span>Distribution</span><strong>itch.io</strong></div>
+            </div>
+          </div>
+          <div>
+            <p class="modal-section-label">TECH STACK</p>
+            <div class="modal-tech-group">
+              <div class="modal-tech-row"><span class="modal-tech-label">Engine</span><div class="tag-list"><span>Unity</span><span>C#</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Mechanics</span><div class="tag-list"><span>Gravity Switching</span><span>Game Physics</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Systems</span><div class="tag-list"><span>Obstacle Spawning</span><span>Score System</span><span>Power-ups</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Input</span><div class="tag-list"><span>Keyboard</span><span>Mouse Click</span><span>Touch</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="modal-section-label" style="margin-top:28px">KEY FEATURES</p>
+        <div class="modal-features-grid">
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x21C5;</span>
+            <h4>Gravity Flip Mechanic</h4>
+            <p>Single tap, click, or spacebar press flips gravity, switching the player between upper and lower surfaces to dodge spikes and obstacles.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x26A1;</span>
+            <h4>Increasing Speed</h4>
+            <p>Gameplay speed gradually increases over time, creating progressively harder survival conditions and a natural difficulty curve.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F9F1;</span>
+            <h4>Obstacle Spawning</h4>
+            <p>A dynamic obstacle spawning system continuously introduces spikes and hazards into the player's path throughout the run.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F3C6;</span>
+            <h4>Score &amp; High Score</h4>
+            <p>A scoring system tracks player performance per run, with high-score tracking to encourage replayability and competition.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x2B50;</span>
+            <h4>Bonus Power-ups</h4>
+            <p>Occasional bonus power-ups appear during runs, introducing gameplay variations and brief advantages to keep sessions fresh.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F602;</span>
+            <h4>Meme Reactions</h4>
+            <p>Performance-based meme-inspired reactions add personality to the arcade experience, making deaths and close calls more entertaining.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screenshots -->
+      <div class="modal-tab-content" data-content="ir-screenshots">
+        <p class="modal-section-label">GAME GALLERY</p>
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <img class="gallery-main-img" src="assets/infinite-runner/Screenshot 2026-04-27 150819.png" alt="Flipfall Yami screenshot" />
+            <div class="gallery-caption">Gameplay — Gravity Flip in Action</div>
+          </div>
+          <div class="gallery-thumbs">
+            <img class="gallery-thumb active" src="assets/infinite-runner/Screenshot 2026-04-27 150819.png" data-caption="Gameplay — Gravity Flip in Action" alt="Gameplay" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 132737.png" data-caption="Early Gameplay" alt="Early Gameplay" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 134247.png" data-caption="Obstacle Layout" alt="Obstacle Layout" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 150754.png" data-caption="Neon Environment" alt="Neon Environment" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 155457.png" data-caption="Speed Progression" alt="Speed Progression" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 155546.png" data-caption="Spike Hazards" alt="Spike Hazards" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 160320.png" data-caption="Score Display" alt="Score Display" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 161820.png" data-caption="Power-up" alt="Power-up" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 162227.png" data-caption="High Speed Run" alt="High Speed Run" />
+            <img class="gallery-thumb" src="assets/infinite-runner/Screenshot 2026-04-27 163518.png" data-caption="Game Over Screen" alt="Game Over Screen" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Architecture -->
+      <div class="modal-tab-content" data-content="ir-architecture">
+        <p class="modal-section-label">GAME ARCHITECTURE</p>
+        <div class="arch-diagram">
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">INPUT LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-keyboard"></i><span>Keyboard</span><small>Spacebar</small></div>
+              <div class="arch-node"><i class="bx bx-mouse"></i><span>Mouse Click</span><small>Left Click</small></div>
+              <div class="arch-node"><i class="bx bx-mobile"></i><span>Touch</span><small>Tap</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ Player Input</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">MECHANICS LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-transfer-alt"></i><span>Gravity Flip</span><small>Physics Switch</small></div>
+              <div class="arch-node"><i class="bx bx-trending-up"></i><span>Speed System</span><small>Increasing Difficulty</small></div>
+              <div class="arch-node"><i class="bx bx-star"></i><span>Power-ups</span><small>Bonus Items</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ Game Systems</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">SYSTEMS LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-infinite"></i><span>Obstacle Spawner</span><small>Procedural Hazards</small></div>
+              <div class="arch-node"><i class="bx bx-trophy"></i><span>Score System</span><small>High Score Tracking</small></div>
+              <div class="arch-node"><i class="bx bx-laugh"></i><span>Meme Reactions</span><small>Performance Feedback</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">GAME SYSTEMS</p>
+        <div class="db-entities">
+          <span class="db-entity">Gravity Switching</span>
+          <span class="db-entity">Obstacle Spawning</span>
+          <span class="db-entity">Speed Progression</span>
+          <span class="db-entity">Score Tracking</span>
+          <span class="db-entity">High Score System</span>
+          <span class="db-entity">Bonus Power-ups</span>
+          <span class="db-entity">Meme Reactions</span>
+          <span class="db-entity">Multi-Input Support</span>
+        </div>
+      </div>
+
+      <!-- Challenges -->
+      <div class="modal-tab-content" data-content="ir-challenges">
+        <p class="modal-section-label">CHALLENGES &amp; SOLUTIONS</p>
+        <div class="challenges-list">
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Responsive Gravity Flip Feel</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Building a gravity-flipping mechanic that feels responsive and satisfying while remaining challenging enough to require skill and timing from the player.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Implemented simple, universal input methods (tap, click, spacebar) so the mechanic is immediately accessible, while the increasing speed creates the challenge rather than the input itself.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Maintaining Difficulty Across an Endless Run</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Keeping an endless runner engaging and progressively challenging without a fixed level structure or scripted difficulty spikes.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Combined gradually increasing gameplay speed with continuous obstacle spawning and occasional power-ups to create a natural difficulty curve and encourage replayability.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="modal-tab-content" data-content="ir-results">
+        <p class="modal-section-label">RESULTS &amp; LEARNINGS</p>
+        <div class="learnings-grid">
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F3AE;</span>
+            <h4>Distinctive Arcade Mechanic</h4>
+            <p>Successfully implemented a gravity-flip mechanic within an endless runner format, demonstrating how a single core mechanic can drive an entire gameplay loop.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F3AF;</span>
+            <h4>Gameplay Programming</h4>
+            <p>Gained practical experience with gravity manipulation, obstacle spawning, difficulty progression, scoring systems, and responsive player controls in Unity.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F504;</span>
+            <h4>Replayable Loop Design</h4>
+            <p>Learned how to design replayable gameplay loops where a simple core mechanic creates increasing difficulty and encourages players to keep attempting better runs.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F4E6;</span>
+            <h4>Game Distribution</h4>
+            <p>Gained experience distributing a game through itch.io and building a community around it with a Discord server for feedback and high-score sharing.</p>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">LINKS</p>
+        <div class="related-projects">
+          <a class="related-item glass text-link" href="https://sleepygod17.itch.io" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
         </div>
       </div>
 

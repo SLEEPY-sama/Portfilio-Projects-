@@ -1,0 +1,28 @@
+Chhala: Woods of Silence
+A dream job shouldn't feel like a death sentence.
+1. Project Hero and Overview
+Chhala: Woods of Silence is a psychological horror walk simulator developed in Unity using C#. The game follows a fresh Forest Department intern who enters a remote forest for what initially seems like an ordinary job. However, the forest begins behaving strangely, with familiar voices and environmental elements creating an unsettling experience. Players must perform routine tasks such as maintaining generators and lighting campfires while questioning whether the environment around them can be trusted.
+
+The game explores psychological horror through environmental storytelling, atmospheric design, and the uncertainty of distinguishing reality from deception. Its central concept revolves around a forest that imitates familiar things, turning seemingly ordinary exploration into a tense survival experience.
+2. Project Information and Technology
+Chhala is a single-player psychological horror experience developed using Unity and C#. It combines first-person exploration, atmospheric gameplay, environmental storytelling, enemy AI, and pathfinding systems. The project focuses on creating an immersive horror experience through gameplay mechanics and environmental presentation.
+
+Technology stack: Unity, C#, Finite State Machines, Enemy AI, Pathfinding, Environmental Storytelling, 3D Game Development.
+3. Screenshots and Gallery
+The gallery should showcase the forest environment, important gameplay locations, atmospheric lighting, generator and campfire interactions, and encounters with the game's enemy. The screenshots should communicate the game's visual identity and psychological horror atmosphere rather than simply displaying development interfaces.
+4. Project Architecture
+Chhala combines player exploration, environmental interactions, and enemy behaviour into a psychological horror gameplay experience. The player explores the forest environment and interacts with important objects such as generators and campfires. Enemy behaviour is implemented using finite state machines, while pathfinding systems support enemy navigation. Environmental storytelling and atmospheric design connect these gameplay elements to the overall horror experience.
+5. Challenges and Solutions
+One of the central design challenges was creating an unsettling horror atmosphere without relying entirely on direct confrontation. The game approaches this through environmental storytelling and the concept of a forest that imitates familiar elements. Another technical challenge involved implementing enemy behaviour and navigation. Finite state machines provide a structured approach to managing enemy behaviour, while pathfinding systems support navigation through the game environment. Combining these systems with exploration and environmental interactions helps maintain tension throughout the experience.
+6. Technical Implementation
+The game was developed using Unity and C#. Enemy AI uses finite state machines to organize different behavioural states and transitions. Pathfinding systems support enemy movement through the environment. The gameplay also incorporates environmental interactions, including maintaining generators and lighting campfires, as part of the player's exploration and progression. Atmospheric gameplay design and environmental storytelling are used to reinforce the psychological horror theme.
+7. Integrations and Tools
+Unity was used as the primary game development engine, with C# for gameplay programming and system implementation. The project involved Unity's game development environment, enemy AI systems, finite state machine logic, and pathfinding functionality.
+8. Results and Learnings
+Chhala provided practical experience developing a psychological horror game with gameplay systems beyond basic player movement. Through the project, I explored enemy AI implementation using finite state machines, pathfinding, environmental storytelling, and atmospheric game design. It helped me understand how technical gameplay systems and environmental presentation can work together to create an immersive player experience.
+9. Related Projects and Links
+Chhala belongs to the Game Development and Interactive Experiences category of my portfolio. It demonstrates my experience with Unity, C#, gameplay programming, enemy AI, and psychological horror design.
+
+Play the game: Chhala: Woods of Silence on itch.io
+
+Project status: Playable game demo.
