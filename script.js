@@ -187,7 +187,12 @@ window.addEventListener('scroll', () => {
 }, { passive: true });
 
 /* ── Project detail modals ── */
+// Move all modals to body to escape any transform stacking context
+document.querySelectorAll('.modal-overlay').forEach(el => document.body.appendChild(el));
+
 function openModal(id) {
+  // reset any active tilt transforms so fixed positioning isn't trapped
+  document.querySelectorAll('.tilt-card').forEach(c => c.style.transform = '');
   const overlay = document.getElementById('modal-' + id);
   if (!overlay) return;
   overlay.classList.add('open');
@@ -201,23 +206,21 @@ function closeModal(overlay) {
 }
 
 document.querySelectorAll('.modal-trigger').forEach(btn => {
-  btn.addEventListener('click', () => openModal(btn.dataset.modal));
+  btn.addEventListener('click', e => {
+    e.stopPropagation();
+    openModal(btn.dataset.modal);
+  });
 });
 
 document.querySelectorAll('.modal-overlay').forEach(overlay => {
-  // close on backdrop click
   overlay.addEventListener('click', e => {
     if (e.target === overlay) closeModal(overlay);
   });
-  // close button
   overlay.querySelector('.modal-close')?.addEventListener('click', () => closeModal(overlay));
 });
 
-// close on Escape
 document.addEventListener('keydown', e => {
-  if (e.key === 'Escape') {
-    document.querySelectorAll('.modal-overlay.open').forEach(closeModal);
-  }
+  if (e.key === 'Escape') document.querySelectorAll('.modal-overlay.open').forEach(closeModal);
 });
 
 /* ── Modal tabs ── */
@@ -238,8 +241,8 @@ document.querySelectorAll('.gallery-thumbs').forEach(thumbs => {
   thumbs.querySelectorAll('.gallery-thumb').forEach(thumb => {
     thumb.addEventListener('click', () => {
       const gallery = thumbs.closest('.modal-gallery');
-      const mainImg = gallery.querySelector('#gallery-main-img');
-      const caption = gallery.querySelector('#gallery-caption');
+      const mainImg = gallery.querySelector('.gallery-main-img');
+      const caption = gallery.querySelector('.gallery-caption');
       thumbs.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
       thumb.classList.add('active');
       mainImg.style.opacity = '0';
@@ -257,7 +260,6 @@ document.querySelectorAll('.challenge-header').forEach(header => {
   header.addEventListener('click', () => {
     const item = header.closest('.challenge-item');
     const isOpen = item.classList.contains('open');
-    // close all in same list
     header.closest('.challenges-list')
       ?.querySelectorAll('.challenge-item')
       .forEach(i => i.classList.remove('open'));
