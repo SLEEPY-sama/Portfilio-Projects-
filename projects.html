@@ -115,7 +115,10 @@
             <h3>Pose Detection Prototype</h3>
             <p>Real-time webcam-based upper-body tracking prototype using MediaPipe landmarks to track the head, shoulders, elbows and wrists in Unity.</p>
             <div class="tag-list"><span>Unity</span><span>C#</span><span>MediaPipe</span><span>Webcam</span></div>
-            <a class="text-link" href="https://github.com/SLEEPY-sama/Computer-Vision-Pose-detection-" target="_blank" rel="noopener">View source code <b>↗</b></a>
+            <div class="card-links">
+              <a class="text-link" href="https://github.com/SLEEPY-sama/Computer-Vision-Pose-detection-" target="_blank" rel="noopener">Source code <b>↗</b></a>
+              <button class="text-link modal-trigger" data-modal="pose">View case study <b>↗</b></button>
+            </div>
           </div>
         </article>
 
@@ -494,6 +497,209 @@
           <div class="related-item glass">CESPL Employee Android App</div>
           <div class="related-item glass">CESPL Client Android App</div>
           <div class="related-item glass">KiraQR — QR Code App</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ── Pose Detection Modal ── -->
+  <div class="modal-overlay" id="modal-pose" role="dialog" aria-modal="true" aria-labelledby="pose-title">
+    <div class="modal-box glass">
+      <button class="modal-close" aria-label="Close">×</button>
+
+      <!-- Hero -->
+      <div class="modal-hero">
+        <div class="modal-hero-art art-vision">
+          <div class="skeleton">
+            <i class="joint j1"></i><i class="joint j2"></i><i class="joint j3"></i>
+            <i class="joint j4"></i><i class="joint j5"></i><i class="joint j6"></i><i class="joint j7"></i>
+            <i class="bone b1"></i><i class="bone b2"></i><i class="bone b3"></i><i class="bone b4"></i>
+          </div>
+        </div>
+        <div class="modal-hero-copy">
+          <span class="work-tag">PROTOTYPE</span>
+          <h2 id="pose-title">Real-Time Body Tracking with Unity and MediaPipe</h2>
+          <p>A computer vision project that integrates MediaPipe pose detection with live webcam input to track and visualize upper-body movements in Unity. Developed as part of a Unity Game Developer technical assessment.</p>
+          <div class="tag-list">
+            <span>Unity 6 LTS</span><span>C#</span><span>MediaPipe</span><span>WebcamTexture</span><span>Computer Vision</span><span>Unity UI</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tabs -->
+      <div class="modal-tabs">
+        <button class="mtab active" data-tab="p-overview">Overview</button>
+        <button class="mtab" data-tab="p-screenshots">Screenshots</button>
+        <button class="mtab" data-tab="p-architecture">Architecture</button>
+        <button class="mtab" data-tab="p-challenges">Challenges</button>
+        <button class="mtab" data-tab="p-results">Results</button>
+      </div>
+
+      <!-- Overview -->
+      <div class="modal-tab-content active" data-content="p-overview">
+        <div class="modal-two-col">
+          <div>
+            <p class="modal-section-label">PROJECT INFO</p>
+            <div class="modal-info-grid">
+              <div class="modal-info-item"><span>Type</span><strong>Windows Desktop Application</strong></div>
+              <div class="modal-info-item"><span>Context</span><strong>Unity Game Developer Technical Assessment</strong></div>
+              <div class="modal-info-item"><span>Engine</span><strong>Unity 6 LTS</strong></div>
+              <div class="modal-info-item"><span>Language</span><strong>C#</strong></div>
+            </div>
+          </div>
+          <div>
+            <p class="modal-section-label">TECH STACK</p>
+            <div class="modal-tech-group">
+              <div class="modal-tech-row"><span class="modal-tech-label">Engine</span><div class="tag-list"><span>Unity 6 LTS</span><span>C#</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Vision</span><div class="tag-list"><span>MediaPipe Unity Plugin</span><span>Pose Landmark Detection</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Input</span><div class="tag-list"><span>WebcamTexture API</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">UI</span><div class="tag-list"><span>Unity UI System</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Tools</span><div class="tag-list"><span>Visual Studio</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="modal-section-label" style="margin-top:28px">KEY FEATURES</p>
+        <div class="modal-features-grid">
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F4F7;</span>
+            <h4>Live Webcam Feed</h4>
+            <p>Captures real-time webcam input through Unity's WebcamTexture API and displays the live camera feed within the application interface.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F9B4;</span>
+            <h4>7 Landmark Tracking</h4>
+            <p>Detects and tracks seven upper-body landmarks: head, left shoulder, right shoulder, left elbow, right elbow, left wrist, and right wrist.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F4CD;</span>
+            <h4>Joint Visualization</h4>
+            <p>Displays visual markers over detected joint positions using the MediaPipe Unity Plugin's marker and tracking visualization components.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x26A1;</span>
+            <h4>Real-Time Performance</h4>
+            <p>Maintains a target performance of over 20 FPS during continuous upper-body tracking with live webcam input.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F50D;</span>
+            <h4>MediaPipe Integration</h4>
+            <p>Integrates the MediaPipe Unity Plugin for pose landmark detection, connecting webcam frames to the detection and visualization pipeline.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F5A5;</span>
+            <h4>Tracking Info Display</h4>
+            <p>Unity UI presents the live camera feed alongside tracking information and FPS details during application execution.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Screenshots -->
+      <div class="modal-tab-content" data-content="p-screenshots">
+        <p class="modal-section-label">APPLICATION GALLERY</p>
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <img class="gallery-main-img" src="assets/pose-detection/601376761-04620119-eb01-4ff3-babe-aa73e3d8f093.png" alt="Pose detection screenshot" />
+            <div class="gallery-caption">Live Webcam Feed with Landmark Detection</div>
+          </div>
+          <div class="gallery-thumbs">
+            <img class="gallery-thumb active" src="assets/pose-detection/601376761-04620119-eb01-4ff3-babe-aa73e3d8f093.png" data-caption="Live Webcam Feed with Landmark Detection" alt="Screenshot 1" />
+            <img class="gallery-thumb" src="assets/pose-detection/601376967-a2186b64-4ca7-4b84-b9e1-150ba69062a0.png" data-caption="Upper Body Joint Tracking" alt="Screenshot 2" />
+            <img class="gallery-thumb" src="assets/pose-detection/601380997-0e71cb13-d549-4e1d-b5f5-22b75fcb0981.png" data-caption="Pose Landmark Visualization" alt="Screenshot 3" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Architecture -->
+      <div class="modal-tab-content" data-content="p-architecture">
+        <p class="modal-section-label">APPLICATION ARCHITECTURE</p>
+        <div class="arch-diagram">
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">INPUT LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-camera"></i><span>Webcam</span><small>WebcamTexture API</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ Webcam Frames</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">DETECTION LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-body"></i><span>MediaPipe Plugin</span><small>Pose Landmark Detection</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ Landmark Positions (7 joints)</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">VISUALIZATION LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-map-pin"></i><span>Marker Components</span><small>Joint Visualization</small></div>
+              <div class="arch-node"><i class="bx bx-desktop"></i><span>Unity UI</span><small>Feed + FPS Display</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">TRACKED LANDMARKS</p>
+        <div class="db-entities">
+          <span class="db-entity">Head</span>
+          <span class="db-entity">Left Shoulder</span>
+          <span class="db-entity">Right Shoulder</span>
+          <span class="db-entity">Left Elbow</span>
+          <span class="db-entity">Right Elbow</span>
+          <span class="db-entity">Left Wrist</span>
+          <span class="db-entity">Right Wrist</span>
+        </div>
+      </div>
+
+      <!-- Challenges -->
+      <div class="modal-tab-content" data-content="p-challenges">
+        <p class="modal-section-label">CHALLENGES &amp; SOLUTIONS</p>
+        <div class="challenges-list">
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Integrating MediaPipe with Unity Webcam Input</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>The primary task was integrating MediaPipe pose detection with live webcam input inside Unity and getting the tracking functionality working correctly within the desktop application.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Configured the MediaPipe Unity Plugin, connected the WebcamTexture feed to the pose detection workflow, and verified that detected landmarks were displayed correctly using the addon library's visualization components.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results -->
+      <div class="modal-tab-content" data-content="p-results">
+        <p class="modal-section-label">RESULTS &amp; LEARNINGS</p>
+        <div class="learnings-grid">
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F3AF;</span>
+            <h4>Successful Real-Time Tracking</h4>
+            <p>Successfully demonstrates real-time upper-body tracking through a webcam using MediaPipe inside Unity, identifying and visualizing all seven upper-body landmarks above 20 FPS.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F4DA;</span>
+            <h4>Third-Party Integration</h4>
+            <p>Gained practical experience integrating third-party computer vision libraries into Unity, working with plugin configuration and connecting external detection systems to Unity's runtime.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F4F9;</span>
+            <h4>Webcam Input Handling</h4>
+            <p>Learned to work with Unity's WebcamTexture API for real-time camera input, processing live frames and feeding them into a detection pipeline.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F527;</span>
+            <h4>Real-Time Systems</h4>
+            <p>Built experience with real-time input systems, interactive applications, and performance considerations when running continuous detection and visualization loops.</p>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">LINKS</p>
+        <div class="related-projects">
+          <a class="related-item glass text-link" href="https://github.com/SLEEPY-sama/Computer-Vision-Pose-detection-" target="_blank" rel="noopener">GitHub Repository <b>↗</b></a>
         </div>
       </div>
 

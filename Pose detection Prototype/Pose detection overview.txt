@@ -1,0 +1,26 @@
+1. Project Hero and Overview
+Real-Time Body Tracking with Unity and MediaPipe
+
+A computer vision project that integrates MediaPipe pose detection with live webcam input to track and visualize upper-body movements in Unity.
+
+This project was developed as part of a Unity Game Developer technical assessment. It demonstrates the integration of computer vision capabilities into a Unity application using the MediaPipe Unity Plugin. The application captures webcam input, detects upper-body landmarks, and displays visual markers corresponding to the user's head, shoulders, elbows, and wrists in real time.
+2. Project Information and Technology
+This is a Windows desktop application developed using Unity 6 LTS and C#. The project uses the MediaPipe Unity Plugin for pose landmark detection, Unity's WebcamTexture API for camera input, and Unity UI System for displaying the camera feed and tracking information.
+
+Technology stack: Unity 6 LTS, C#, MediaPipe Unity Plugin, Computer Vision, Pose Landmark Detection, WebcamTexture API, Unity UI.
+3. Screenshots and Gallery
+The gallery showcases the application during execution, including the live webcam feed, detected upper-body landmarks, and visual markers displayed over the tracked joints. These screenshots demonstrate the integration between webcam input and MediaPipe-based pose detection.
+4. Project Architecture
+The application follows a webcam-to-visualization workflow. Webcam input is captured through Unity's camera interface and passed to the MediaPipe pose detection functionality provided by the addon library. The detected landmark information is then used by the existing visualization components to display the corresponding upper-body joints. The Unity interface presents the live camera feed alongside tracking information and FPS details.
+5. Challenges and Solutions
+The primary task was integrating MediaPipe pose detection with live webcam input inside Unity and getting the tracking functionality working within the desktop application. This involved configuring the plugin, connecting the webcam feed to the pose detection workflow, and verifying that the detected landmarks were displayed correctly. Existing addon library components handled much of the underlying detection and visualization functionality.
+6. Technical Implementation
+The application uses MediaPipe Pose Landmark Detection to identify seven upper-body landmarks: the head, left shoulder, right shoulder, left elbow, right elbow, left wrist, and right wrist. Webcam frames are captured through Unity's WebcamTexture API and processed through the integrated MediaPipe functionality. The detected landmark positions are visualized using the marker and tracking components available in the addon library, allowing the application to display continuous upper-body tracking.
+7. Integrations and Tools
+The main integration involved connecting the MediaPipe Unity Plugin with Unity's webcam input system. The addon library provided the existing pose detection and visualization components, while Unity 6 LTS, C#, Visual Studio, and the Unity UI System were used to configure and run the application.
+8. Results and Learnings
+The project successfully demonstrates real-time upper-body tracking through a webcam using MediaPipe inside Unity. It can identify and visualize seven upper-body landmarks while maintaining a target performance of over 20 FPS. Through this implementation, I gained practical experience integrating third-party computer vision libraries into Unity, working with webcam input, configuring pose detection systems, and building interactive applications using real-time tracking data.
+9. Related Projects and Links
+The project belongs to the Computer Vision and Interactive Applications category of my development portfolio. It demonstrates my experience working with Unity, C#, third-party integrations, and real-time input systems.
+
+GitHub Repository: https://github.com/SLEEPY-sama/Computer-Vision-Pose-detection-
