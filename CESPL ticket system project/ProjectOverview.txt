@@ -1,0 +1,201 @@
+# CESPL ERP Ticket Management System
+
+## Project Overview and Technical Documentation
+
+### 1. Project Hero and Overview
+
+CESPL ERP Ticket Management System is a multi-user ticket and task management platform developed to streamline communication, task allocation, project coordination, and employee work tracking within an ERP environment. The system allows administrators, employees, clients, and project-specific client users to manage tickets, monitor progress, communicate through comments, upload attachments, and maintain a structured record of work.
+
+The project was developed to improve the organisation's existing workflow by introducing better ticket assignment, project-based access control, timesheet tracking, automated email notifications, reporting, and multi-user client functionality. Rather than being limited to basic CRUD operations, the system handles real-world business requirements involving multiple user roles, relational data, access permissions, automated processes, and production database management.
+
+### 2. Project Information and Technology Stack
+
+Project Type Business ERP  Enterprise Ticket Management System
+Domain Enterprise Resource Planning, Project Management, Workflow Automation
+Architecture Client-Server Architecture with REST APIs
+Database Microsoft SQL Server
+
+Technologies and tools
+
+- Frontend React.js, Vite, Material UI
+- Backend Node.js, Express.js
+- Database Microsoft SQL Server
+- Database Access SQL queries and stored procedures
+- Authentication JSON Web Tokens (JWT)
+- Password Security bcrypt  bcryptjs
+- Mobile Development Android Studio, Java
+- Push Notifications Firebase Cloud Messaging (FCM)
+- Email Integration SMTP-based email service
+- Hosting Windows Server, IIS
+- Development Tools Visual Studio, VS Code, SQL Server Management Studio, Android Studio
+- Version Control Git
+
+### 3. Application Screenshots and Gallery
+
+The portfolio gallery can showcase the following application components
+
+- Admin Dashboard Overview of employees, clients, projects, and ticket statistics.
+- Project Management Project creation, project administrators, client management, and project-related information.
+- Ticket Management Ticket creation, assignment, status tracking, and ticket updates.
+- Ticket Details Ticket information, comments, attachments, assignment details, and work history.
+- Employee Dashboard Employee-specific tickets and work management.
+- Client Dashboard Client-facing ticket tracking and communication.
+- Timesheet Management Daily work reporting, employee work logs, and timesheet exports.
+- Reporting Excel exports and consolidated project or employee reports.
+- Mobile Applications Employee and client Android applications.
+
+### 4. System Architecture
+
+The application follows a layered client-server architecture.
+
+Frontend Layer The React and Vite application provides the user interface for administrators, employees, and clients. Material UI is used for interface components, forms, tables, dashboards, and responsive layouts.
+
+Backend Layer The Node.js and Express.js server handles authentication, API requests, business logic, role-based access restrictions, ticket operations, project management, and integrations. The backend communicates with the database through SQL queries and stored procedures.
+
+Database Layer Microsoft SQL Server stores users, projects, tickets, comments, attachments, timesheet records, client relationships, notification logs, and other application data.
+
+Integration Layer Firebase Cloud Messaging supports mobile push notifications, while the email service handles automated reminders and reports. Windows Task Scheduler executes scheduled backend jobs.
+
+Architecture Flow
+
+User Interface (React  Android) → REST API (Node.js  Express) → Authentication and Business Logic → Microsoft SQL Server
+
+External integrations connect to the backend through dedicated services, including Firebase Cloud Messaging, email services, and scheduled job scripts.
+
+### 5. Major Features and Technical Implementation
+
+Multi-Role Authentication and Access Control
+
+Implemented JWT-based authentication with role information embedded in the token. Passwords are hashed using bcrypt before storage. Backend middleware verifies tokens and identifies the authenticated user and their role.
+
+The system supports multiple roles, including administrators, employees, clients, and project clients. API-level access restrictions ensure that users can access information according to their permissions and project relationships.
+
+Project and Client Management
+
+Implemented project management functionality with project administrators and client accounts. The database supports relationships between projects, administrators, employees, and clients.
+
+Extended the client management structure to support multiple users under a client account. Introduced a dedicated ClientUsers relationship table to associate client users with projects and define their roles, such as ProjectAdmin and ProjectClient.
+
+This allows one project to support multiple client-side users without requiring separate project records for each user.
+
+Ticket Management and Assignment
+
+Implemented ticket creation, editing, assignment, status updates, and ticket tracking. Tickets maintain relationships with projects, clients, and assigned employees.
+
+Improved employee assignment functionality by moving away from strict project-membership validation. Employees can now be selected from the global employee list, while ticket access and project-level permissions remain separately controlled by the backend.
+
+Ticket Comments and Attachments
+
+Integrated ticket-related comments and attachment handling to maintain communication and supporting information within individual tickets. This provides a conversation history associated with each ticket rather than relying entirely on external communication.
+
+Ticket Handover and History Tracking
+
+Implemented ticket handover history to maintain a record of reassignment activities. The history structure includes information about the ticket, previous and new assignment details, reassignment time, and status information such as FromStatus and ToStatus.
+
+Timesheet Management
+
+Worked on timesheet functionality to record employee work against tickets. The system supports daily work descriptions, previous work information, total work calculations, and reporting.
+
+Improved time calculations to handle hours and minutes correctly, preventing minute values from being incorrectly interpreted as hours. Added Excel export functionality that respects the current search and date filters.
+
+Automated Email Notifications and Reminders
+
+Developed a scheduled ticket reminder workflow for tickets that remain in Open status for more than 72 hours.
+
+The reminder system is designed to group eligible tickets by their respective owners and send one consolidated daily email at 900 AM rather than sending separate emails for every ticket.
+
+Implemented reminder tracking using TicketReminderEmailLog and configuration through TicketReminderSettings. The logging mechanism tracks processing status, successful delivery, and failures, allowing failed reminders to be considered for retry.
+
+Reporting and Excel Export
+
+Implemented export functionality for business reporting. Project-related exports include project information, administrator details, and associated client information.
+
+Additional reporting work includes timesheet exports and structured report generation. Exported reports focus on useful business information rather than exposing unnecessary internal database identifiers or sensitive information.
+
+### 6. Database Design and Management
+
+Microsoft SQL Server is used as the central relational database.
+
+Important database entities include
+
+- Users Stores administrator, employee, and client account information.
+- Projects Stores project details and relationships.
+- UserProjects Maps employees and administrators to projects.
+- ClientUsers Supports multiple users associated with a client project.
+- Tickets Stores ticket information, assignments, and status.
+- Comments Stores ticket-related communication.
+- CommentAttachments Stores attachment metadata and relationships.
+- TimesheetReportOwners Maintains report recipient information.
+- TimesheetReportEmailLog Tracks timesheet report email activity.
+- TicketReminderEmailLog Tracks ticket reminder delivery status.
+- TicketReminderSettings Stores reminder configuration.
+- TicketHandoverHistory Maintains ticket reassignment history.
+
+The database was extended as new business requirements emerged. This involved creating new tables, adding columns, introducing foreign-key relationships, and updating existing stored procedures.
+
+Database Development and Deployment A separate development database, TestDBcespl, was used to test schema changes before applying them to the production CESPL database. Database restoration, schema comparison, migration scripts, and production-safe SQL changes were part of the development workflow.
+
+### 7. Integrations and Development Tools
+
+Firebase Cloud Messaging Used for push notification functionality in the Android applications.
+
+Email Service Integrated with the backend to send ticket reminders and automated reports.
+
+Android Applications Developed supporting client and employee applications using Java and Android Studio.
+
+IIS Hosting Worked with hosting the React frontend and Node.js backend in a Windows ServerIIS environment, including URL rewriting and deployment-related troubleshooting.
+
+Windows Task Scheduler Used to execute backend scripts automatically at scheduled times, including daily reminder and timesheet-related jobs.
+
+Git Used as part of the source-code version-control workflow, with SQL migration scripts considered for tracking database changes alongside application code.
+
+### 8. Challenges and Solutions
+
+Challenge Project-Based Employee Assignment Restrictions
+
+Initially, employee assignment was restricted to employees linked to the same project through the UserProjects table. This prevented administrators from assigning tickets to employees outside that project. The backend validation was redesigned to validate the selected employee against the global Users table while keeping ticket access restrictions intact.
+
+Challenge Supporting Multiple Users Under One Client
+
+The original client structure needed to support multiple users associated with a single project. A separate ClientUsers relationship table was introduced to manage these associations and distinguish between project administrators and project clients.
+
+Challenge Production Database Differences
+
+Development and production databases were not always structurally identical. Missing columns and schema differences caused API errors in production. A separate development database and conditional SQL migration scripts were used to introduce missing columns safely.
+
+Challenge Automated Reminder Management
+
+Sending individual reminders for every overdue ticket could generate excessive emails. The reminder workflow was redesigned around grouping eligible tickets by owner and sending consolidated daily email reports, with database-backed delivery tracking.
+
+Challenge Deployment and Hosting Issues
+
+Worked through IIS configuration, URL rewriting, backend deployment, SSL-related configuration, and frontendbackend integration issues to ensure that the application could operate in a production hosting environment.
+
+Challenge Maintaining Accurate Timesheet Data
+
+Time calculations involving hours and minutes required careful handling. The calculation logic and export functionality were adjusted to maintain consistent time values and accurate reporting.
+
+### 9. Results and Learnings
+
+This project provided practical experience in developing and maintaining a business-oriented full-stack application. It involved working beyond the frontend and implementing backend APIs, database relationships, authentication, authorization, scheduled jobs, email integration, mobile notifications, reporting, and deployment workflows.
+
+The most valuable learning experience was understanding how real business requirements affect software architecture. New features often required coordinated changes across the frontend, backend, database, and existing workflows. Production issues also highlighted the importance of database migrations, backward compatibility, validation, logging, and testing changes before deployment.
+
+The project strengthened practical knowledge of React, Node.js, Express, SQL Server, REST API development, JWT authentication, relational database design, Android development, Firebase integration, and Windows-based deployment.
+
+### 10. Related Projects and Links
+
+Related Work
+
+- CESPL Employee Android Application
+- CESPL Client Android Application
+- KiraQR QR Code Maker and Scanner
+- Personal Developer Portfolio
+- Unity Game Development Projects
+
+Project Links
+
+- Live Application [[httpsticket.clickerpservices.com5003](httpsticket.clickerpservices.com5003)]
+- Portfolio Case Study [[httpssleepy-sama.github.ioPortfilio-Projects-projects.html](httpssleepy-sama.github.ioPortfilio-Projects-projects.html)]
+
+Note Replace the placeholders with approved public links. Do not publish company credentials, internal server addresses, client information, production database details, API secrets, or confidential screenshots.

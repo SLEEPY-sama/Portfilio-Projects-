@@ -80,7 +80,10 @@
             <h3>Ticket Management Platform</h3>
             <p>Enhanced an existing React and Node.js platform, recreated its database structure in SQL Server, added multi-user/project access, notifications, security checks and IIS deployment.</p>
             <div class="tag-list"><span>React</span><span>Node.js</span><span>SQL Server</span><span>Express</span><span>IIS</span></div>
-            <span class="private-note">Professional company project · Source code and internal details are confidential</span>
+            <div class="card-links">
+              <button class="text-link modal-trigger" data-modal="cespl">View case study <b>↗</b></button>
+            </div>
+            <span class="private-note">Professional company project · Source code is confidential</span>
           </div>
         </article>
 
@@ -198,6 +201,304 @@
       </div>
     </section>
   </main>
+
+  <!-- ── CESPL Modal ── -->
+  <div class="modal-overlay" id="modal-cespl" role="dialog" aria-modal="true" aria-labelledby="cespl-title">
+    <div class="modal-box glass">
+
+      <button class="modal-close" aria-label="Close">×</button>
+
+      <!-- 1. Hero -->
+      <div class="modal-hero">
+        <div class="modal-hero-art art-ticket">
+          <div class="ticket-window"><div class="ticket-bar"></div><div class="ticket-lines"><i></i><i></i><i></i></div><div class="ticket-pill">PRODUCTION</div></div>
+        </div>
+        <div class="modal-hero-copy">
+          <span class="work-tag">COMPANY PROJECT</span>
+          <h2 id="cespl-title">CESPL ERP Ticket Management System</h2>
+          <p>A multi-user ticket and task management platform developed to streamline communication, task allocation, project coordination, and employee work tracking within an ERP environment. Supports administrators, employees, clients, and project-specific client users.</p>
+          <div class="tag-list">
+            <span>React</span><span>Node.js</span><span>Express</span><span>SQL Server</span>
+            <span>JWT</span><span>bcrypt</span><span>FCM</span><span>IIS</span><span>Java</span><span>Android</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab nav -->
+      <div class="modal-tabs">
+        <button class="mtab active" data-tab="overview">Overview</button>
+        <button class="mtab" data-tab="screenshots">Screenshots</button>
+        <button class="mtab" data-tab="architecture">Architecture</button>
+        <button class="mtab" data-tab="challenges">Challenges</button>
+        <button class="mtab" data-tab="learnings">Results</button>
+      </div>
+
+      <!-- 2. Overview tab -->
+      <div class="modal-tab-content active" data-content="overview">
+        <div class="modal-two-col">
+          <div>
+            <p class="modal-section-label">PROJECT INFO</p>
+            <div class="modal-info-grid">
+              <div class="modal-info-item"><span>Type</span><strong>Business ERP · Enterprise Ticket System</strong></div>
+              <div class="modal-info-item"><span>Domain</span><strong>ERP, Project Management, Workflow Automation</strong></div>
+              <div class="modal-info-item"><span>Architecture</span><strong>Client-Server · REST APIs</strong></div>
+              <div class="modal-info-item"><span>Database</span><strong>Microsoft SQL Server</strong></div>
+              <div class="modal-info-item"><span>Hosting</span><strong>Windows Server · IIS</strong></div>
+            </div>
+          </div>
+          <div>
+            <p class="modal-section-label">TECH STACK</p>
+            <div class="modal-tech-group">
+              <div class="modal-tech-row"><span class="modal-tech-label">Frontend</span><div class="tag-list"><span>React.js</span><span>Vite</span><span>Material UI</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Backend</span><div class="tag-list"><span>Node.js</span><span>Express.js</span><span>JWT</span><span>bcrypt</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Database</span><div class="tag-list"><span>SQL Server</span><span>Stored Procedures</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Mobile</span><div class="tag-list"><span>Android Studio</span><span>Java</span><span>FCM</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Integrations</span><div class="tag-list"><span>SMTP Email</span><span>Firebase FCM</span><span>Task Scheduler</span></div></div>
+              <div class="modal-tech-row"><span class="modal-tech-label">Tools</span><div class="tag-list"><span>VS Code</span><span>SSMS</span><span>Git</span><span>IIS</span></div></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="modal-section-label" style="margin-top:28px">KEY FEATURES</p>
+        <div class="modal-features-grid">
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F512;</span>
+            <h4>Multi-Role Auth</h4>
+            <p>JWT-based authentication with role-embedded tokens. bcrypt password hashing. API-level access restrictions per role and project.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F4CB;</span>
+            <h4>Ticket Management</h4>
+            <p>Full ticket lifecycle: creation, assignment, status tracking, comments, attachments, and handover history with FromStatus / ToStatus.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x23F0;</span>
+            <h4>Automated Reminders</h4>
+            <p>Scheduled daily email at 9 AM for tickets open &gt;72 hours. Grouped by owner. Tracked via TicketReminderEmailLog with retry support.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F4CA;</span>
+            <h4>Timesheets &amp; Exports</h4>
+            <p>Daily work logging against tickets. Correct hours/minutes handling. Excel exports respecting active search and date filters.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F465;</span>
+            <h4>Multi-Client Users</h4>
+            <p>ClientUsers relationship table supports multiple users under one client account with ProjectAdmin and ProjectClient roles.</p>
+          </div>
+          <div class="modal-feature-card glass">
+            <span class="modal-feature-icon">&#x1F4F1;</span>
+            <h4>Android Apps</h4>
+            <p>Separate employee and client Android applications with Firebase Cloud Messaging push notifications.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Screenshots tab -->
+      <div class="modal-tab-content" data-content="screenshots">
+        <p class="modal-section-label">APPLICATION GALLERY</p>
+        <div class="modal-gallery">
+          <div class="gallery-main">
+            <img id="gallery-main-img" src="assets/cespl-ticket/Screenshot 2026-08-17 131645.png" alt="Application screenshot" />
+            <div class="gallery-caption" id="gallery-caption">Admin Dashboard</div>
+          </div>
+          <div class="gallery-thumbs">
+            <img class="gallery-thumb active" src="assets/cespl-ticket/Screenshot 2026-08-17 131645.png" data-caption="Admin Dashboard" alt="Admin Dashboard" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-08-12 160539.png" data-caption="Ticket Management" alt="Ticket Management" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-08-12 162345.png" data-caption="Project Management" alt="Project Management" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-08-12 163254.png" data-caption="Ticket Details" alt="Ticket Details" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-12-20 121829.png" data-caption="Employee Dashboard" alt="Employee Dashboard" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-12-20 121920.png" data-caption="Timesheet Management" alt="Timesheet Management" />
+            <img class="gallery-thumb" src="assets/cespl-ticket/Screenshot 2026-12-20 121954.png" data-caption="Reporting" alt="Reporting" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Architecture tab -->
+      <div class="modal-tab-content" data-content="architecture">
+        <p class="modal-section-label">SYSTEM ARCHITECTURE</p>
+        <div class="arch-diagram">
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">UI LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-desktop"></i><span>React + Vite</span><small>Material UI</small></div>
+              <div class="arch-node"><i class="bx bxl-android"></i><span>Android Apps</span><small>Employee + Client</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ REST API</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">BACKEND LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bxl-nodejs"></i><span>Node.js</span><small>Express.js</small></div>
+              <div class="arch-node"><i class="bx bx-lock-alt"></i><span>Auth &amp; Logic</span><small>JWT · bcrypt</small></div>
+              <div class="arch-node"><i class="bx bx-time"></i><span>Task Scheduler</span><small>Scheduled Jobs</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ SQL Queries &amp; Stored Procedures</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">DATABASE LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bx-data"></i><span>SQL Server</span><small>CESPL DB</small></div>
+            </div>
+          </div>
+          <div class="arch-arrow">↓ External Integrations</div>
+          <div class="arch-layer glass">
+            <span class="arch-layer-label">INTEGRATION LAYER</span>
+            <div class="arch-nodes">
+              <div class="arch-node"><i class="bx bxl-firebase"></i><span>Firebase FCM</span><small>Push Notifications</small></div>
+              <div class="arch-node"><i class="bx bx-envelope"></i><span>SMTP Email</span><small>Reminders &amp; Reports</small></div>
+              <div class="arch-node"><i class="bx bx-server"></i><span>IIS</span><small>Windows Server</small></div>
+            </div>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">DATABASE ENTITIES</p>
+        <div class="db-entities">
+          <span class="db-entity">Users</span><span class="db-entity">Projects</span><span class="db-entity">UserProjects</span>
+          <span class="db-entity">ClientUsers</span><span class="db-entity">Tickets</span><span class="db-entity">Comments</span>
+          <span class="db-entity">CommentAttachments</span><span class="db-entity">TicketHandoverHistory</span>
+          <span class="db-entity">TimesheetReportOwners</span><span class="db-entity">TimesheetReportEmailLog</span>
+          <span class="db-entity">TicketReminderEmailLog</span><span class="db-entity">TicketReminderSettings</span>
+        </div>
+      </div>
+
+      <!-- 5. Challenges tab -->
+      <div class="modal-tab-content" data-content="challenges">
+        <p class="modal-section-label">CHALLENGES &amp; SOLUTIONS</p>
+        <div class="challenges-list">
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Project-Based Employee Assignment Restrictions</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Employee assignment was restricted to employees linked to the same project via UserProjects, preventing admins from assigning tickets to employees outside that project.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Redesigned backend validation to check the selected employee against the global Users table while keeping ticket access restrictions intact at the API level.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Supporting Multiple Users Under One Client</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>The original client structure could not support multiple users associated with a single project without creating duplicate project records.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Introduced a dedicated ClientUsers relationship table to manage associations and distinguish between ProjectAdmin and ProjectClient roles.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Production Database Differences</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Development and production databases were not always structurally identical. Missing columns caused API errors in production.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Used a separate TestDBcespl development database and conditional SQL migration scripts to introduce missing columns safely before production deployment.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Automated Reminder Management</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Sending individual reminders for every overdue ticket would generate excessive emails and create noise for users.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Redesigned the workflow to group eligible tickets by owner and send one consolidated daily email, with database-backed delivery tracking and retry support.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Deployment and IIS Hosting Issues</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>IIS configuration, URL rewriting, SSL, and frontend/backend integration caused issues when deploying to the production Windows Server environment.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Worked through IIS configuration, URL rewriting rules, backend deployment, and SSL-related settings to ensure stable production operation.</p>
+              </div>
+            </div>
+          </div>
+          <div class="challenge-item glass">
+            <div class="challenge-header">
+              <span class="challenge-icon">&#x26A0;</span>
+              <h4>Accurate Timesheet Calculations</h4>
+            </div>
+            <div class="challenge-body">
+              <div class="challenge-col">
+                <span class="challenge-label problem">PROBLEM</span>
+                <p>Time calculations involving hours and minutes were incorrectly interpreting minute values as hours, causing inaccurate timesheet data.</p>
+              </div>
+              <div class="challenge-col">
+                <span class="challenge-label solution">SOLUTION</span>
+                <p>Adjusted calculation logic and export functionality to correctly handle hours and minutes separately, maintaining consistent values across reports.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Results tab -->
+      <div class="modal-tab-content" data-content="learnings">
+        <p class="modal-section-label">RESULTS &amp; LEARNINGS</p>
+        <div class="learnings-grid">
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F4A1;</span>
+            <h4>Real Business Requirements</h4>
+            <p>Learned how real business requirements affect software architecture. New features required coordinated changes across frontend, backend, database, and existing workflows simultaneously.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F6E1;</span>
+            <h4>Production Safety</h4>
+            <p>Production issues highlighted the importance of database migrations, backward compatibility, validation, logging, and testing changes before deployment to live systems.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F527;</span>
+            <h4>Full-Stack Ownership</h4>
+            <p>Gained practical experience beyond the frontend: backend APIs, database design, authentication, scheduled jobs, email integration, mobile notifications, reporting, and deployment.</p>
+          </div>
+          <div class="learning-card glass">
+            <span class="learning-icon">&#x1F4F1;</span>
+            <h4>Mobile + Web Integration</h4>
+            <p>Strengthened knowledge of Android development, Firebase FCM integration, and keeping mobile and web applications in sync with a shared backend.</p>
+          </div>
+        </div>
+        <p class="modal-section-label" style="margin-top:28px">RELATED PROJECTS</p>
+        <div class="related-projects">
+          <div class="related-item glass">CESPL Employee Android App</div>
+          <div class="related-item glass">CESPL Client Android App</div>
+          <div class="related-item glass">KiraQR — QR Code App</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
 
   <footer class="footer section-wrap">
     <a class="brand" href="index.html"><span class="brand-mark">RW</span><span>rohit<span class="muted">.dev</span></span></a>

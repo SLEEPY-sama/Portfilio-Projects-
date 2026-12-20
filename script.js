@@ -185,3 +185,82 @@ window.addEventListener('scroll', () => {
     ? '0 8px 40px rgba(0,0,0,.4)'
     : '';
 }, { passive: true });
+
+/* ── Project detail modals ── */
+function openModal(id) {
+  const overlay = document.getElementById('modal-' + id);
+  if (!overlay) return;
+  overlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  overlay.querySelector('.modal-box').scrollTop = 0;
+}
+
+function closeModal(overlay) {
+  overlay.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('.modal-trigger').forEach(btn => {
+  btn.addEventListener('click', () => openModal(btn.dataset.modal));
+});
+
+document.querySelectorAll('.modal-overlay').forEach(overlay => {
+  // close on backdrop click
+  overlay.addEventListener('click', e => {
+    if (e.target === overlay) closeModal(overlay);
+  });
+  // close button
+  overlay.querySelector('.modal-close')?.addEventListener('click', () => closeModal(overlay));
+});
+
+// close on Escape
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    document.querySelectorAll('.modal-overlay.open').forEach(closeModal);
+  }
+});
+
+/* ── Modal tabs ── */
+document.querySelectorAll('.modal-tabs').forEach(tabBar => {
+  tabBar.querySelectorAll('.mtab').forEach(tab => {
+    tab.addEventListener('click', () => {
+      const box = tabBar.closest('.modal-box');
+      tabBar.querySelectorAll('.mtab').forEach(t => t.classList.remove('active'));
+      box.querySelectorAll('.modal-tab-content').forEach(c => c.classList.remove('active'));
+      tab.classList.add('active');
+      box.querySelector(`.modal-tab-content[data-content="${tab.dataset.tab}"]`)?.classList.add('active');
+    });
+  });
+});
+
+/* ── Gallery thumbnails ── */
+document.querySelectorAll('.gallery-thumbs').forEach(thumbs => {
+  thumbs.querySelectorAll('.gallery-thumb').forEach(thumb => {
+    thumb.addEventListener('click', () => {
+      const gallery = thumbs.closest('.modal-gallery');
+      const mainImg = gallery.querySelector('#gallery-main-img');
+      const caption = gallery.querySelector('#gallery-caption');
+      thumbs.querySelectorAll('.gallery-thumb').forEach(t => t.classList.remove('active'));
+      thumb.classList.add('active');
+      mainImg.style.opacity = '0';
+      setTimeout(() => {
+        mainImg.src = thumb.src;
+        if (caption) caption.textContent = thumb.dataset.caption || '';
+        mainImg.style.opacity = '1';
+      }, 150);
+    });
+  });
+});
+
+/* ── Challenge accordion ── */
+document.querySelectorAll('.challenge-header').forEach(header => {
+  header.addEventListener('click', () => {
+    const item = header.closest('.challenge-item');
+    const isOpen = item.classList.contains('open');
+    // close all in same list
+    header.closest('.challenges-list')
+      ?.querySelectorAll('.challenge-item')
+      .forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  });
+});
