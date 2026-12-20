@@ -1,0 +1,26 @@
+RentMate
+Smart Rent & Tenant Management for Landlords
+1. Project Hero and Overview
+RentMate is an Android application designed to simplify rental property management for landlords and property owners. It provides a centralized platform to manage multiple rental properties, organize tenant information, track monthly rent payments, monitor outstanding dues, and generate digital payment receipts. The application aims to reduce the manual effort involved in rental management by bringing essential property and payment operations into a single mobile dashboard.
+2. Project Information and Technology
+RentMate is a native Android application developed using Java and Android Studio. Firebase provides the backend infrastructure through Firebase Authentication and Cloud Firestore for user authentication and cloud-based data storage. The application also integrates Google Play Billing for subscription management, Google AdMob for advertising, and the Google Play In-App Updates API for application updates.
+
+Technology stack: Java, Android Studio, Android SDK, Firebase Authentication, Cloud Firestore, Google Play Billing, Google AdMob, In-App Updates API, PDF Generation, RecyclerView, Material Design Components.
+3. Screenshots and Gallery
+The application gallery showcases RentMate's main interface, including the property dashboard, tenant management screens, rent tracking interface, payment history, and receipt generation. These screens demonstrate how landlords can navigate between properties, manage tenant records, monitor payment statuses, and access rental information through a centralized mobile application.
+4. Project Architecture
+RentMate follows an Android application architecture integrated with Firebase and Google Play services. The Android application handles the user interface, navigation, property management, tenant operations, and rent tracking. Firebase Authentication manages user login, while Cloud Firestore stores application data and supports cloud synchronization. Google Play Billing handles subscription purchases and premium feature access. AdMob provides advertising functionality, and the In-App Updates API supports flexible and immediate application updates. A PDF receipt generation system allows users to create and share rent payment records.
+5. Challenges and Solutions
+One of the main challenges in developing RentMate was organizing rental information across multiple properties, tenants, rooms, and recurring payment cycles. The application addresses this through property-wise tenant organization and dedicated rent tracking functionality. Another important challenge was implementing recurring rent calculations and maintaining payment histories so that landlords could identify paid and outstanding balances. Firebase integration provides cloud-based data storage and authentication, while Google Play Billing introduces subscription handling and premium feature management. The application also incorporates digital receipt generation to make payment record management more convenient.
+6. Technical Implementation
+RentMate uses Java and Android SDK components to implement its mobile interface and application functionality. Firebase Authentication provides the login system, while Cloud Firestore stores property, tenant, and payment-related information. The rent management functionality supports monthly rent calculations, payment status updates, outstanding balance tracking, and payment history. Property and tenant records are organized through dedicated management screens, with RecyclerView used to display structured information. The application also includes PDF receipt generation, allowing payment records to be generated and shared digitally.
+7. Integrations and Tools
+The project integrates several Google services to provide additional functionality beyond standard Android application development. Firebase Authentication and Cloud Firestore provide backend services, while Google Play Billing supports monthly and yearly subscription plans. Google AdMob is integrated for banner advertising, and the Google Play In-App Updates API supports application update workflows. Android Studio was used as the primary development environment, alongside Android SDK tools and Material Design components.
+8. Results and Learnings
+RentMate provided practical experience in developing and publishing a real-world Android application with cloud-backed functionality and monetization features. The project brought together authentication, database design, recurring payment logic, subscription management, advertising integration, and digital document generation in a single application. Through its development, I gained experience working with Firebase services, managing structured application data, implementing Google Play integrations, handling application updates, and developing features intended for actual users.
+9. Related Projects and Links
+RentMate belongs to the Android Application Development category of my portfolio. It demonstrates my experience building a complete mobile application with cloud backend integration, payment-related functionality, and Google Play services.
+
+Google Play Store: https://play.google.com/store/apps/details?id=com.rentmate.manage
+
+GitHub Repository: https://github.com/SLEEPY-sama/Rentmare
