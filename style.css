@@ -704,3 +704,37 @@ a { color: inherit; text-decoration: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* ── Social icon row ── */
+.social-icon-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+.social-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: rgba(255,255,255,.04);
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+  color: #9ba6c3;
+  transition: color .2s, border-color .2s, background .2s, box-shadow .2s, transform .2s;
+}
+.social-icon-btn:hover {
+  color: var(--cyan);
+  border-color: rgba(112,225,238,.45);
+  background: rgba(112,225,238,.08);
+  box-shadow: 0 0 16px rgba(112,225,238,.25);
+  transform: translateY(-3px);
+}
+.social-icon-btn i { line-height: 1; }
+
+/* ── Contact card social icon row spacing ── */
+.contact-card .social-icon-row { margin-top: 20px; }
+
+/* ── Boxicons sizing fix inside contact-link-icon ── */
+.contact-link-icon i { font-size: 20px; line-height: 1; }

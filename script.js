@@ -23,11 +23,18 @@ if (cursorGlow) {
   });
 }
 
-/* ── Particle canvas ── */
+/* ── Interactive nebula background ── */
 const canvas = document.getElementById('particles');
 if (canvas) {
   const ctx = canvas.getContext('2d');
-  let W, H, particles = [];
+  let W, H;
+  const mouse = { x: -9999, y: -9999 };
+  const COLORS = ['112,225,238', '167,139,250', '237,155,214', '96,165,250'];
+  const COUNT = 110;
+  const CONNECT_DIST = 130;
+  const MOUSE_REPEL = 120;
+
+  function rand(a, b) { return Math.random() * (b - a) + a; }
 
   function resize() {
     W = canvas.width  = window.innerWidth;
@@ -35,27 +42,76 @@ if (canvas) {
   }
   resize();
   window.addEventListener('resize', resize);
+  document.addEventListener('mousemove', e => { mouse.x = e.clientX; mouse.y = e.clientY; });
+  document.addEventListener('mouseleave', () => { mouse.x = -9999; mouse.y = -9999; });
 
-  function rand(min, max) { return Math.random() * (max - min) + min; }
+  const particles = Array.from({ length: COUNT }, () => ({
+    x:  rand(0, window.innerWidth),
+    y:  rand(0, window.innerHeight),
+    r:  rand(0.5, 2),
+    dx: rand(-0.22, 0.22),
+    dy: rand(-0.22, 0.22),
+    baseAlpha: rand(0.2, 0.6),
+    color: COLORS[Math.floor(Math.random() * COLORS.length)],
+    twinkleOffset: rand(0, Math.PI * 2)
+  }));
 
-  for (let i = 0; i < 70; i++) {
-    particles.push({
-      x: rand(0, window.innerWidth),
-      y: rand(0, window.innerHeight),
-      r: rand(0.4, 1.6),
-      dx: rand(-0.18, 0.18),
-      dy: rand(-0.18, 0.18),
-      alpha: rand(0.15, 0.55)
-    });
-  }
-
-  function drawParticles() {
+  let frame = 0;
+  function draw() {
+    frame++;
     ctx.clearRect(0, 0, W, H);
+
+    /* draw connections */
+    for (let i = 0; i < COUNT; i++) {
+      for (let j = i + 1; j < COUNT; j++) {
+        const a = particles[i], b = particles[j];
+        const dx = a.x - b.x, dy = a.y - b.y;
+        const dist = Math.sqrt(dx * dx + dy * dy);
+        if (dist < CONNECT_DIST) {
+          const alpha = (1 - dist / CONNECT_DIST) * 0.18;
+          ctx.beginPath();
+          ctx.moveTo(a.x, a.y);
+          ctx.lineTo(b.x, b.y);
+          ctx.strokeStyle = `rgba(${a.color},${alpha})`;
+          ctx.lineWidth = 0.6;
+          ctx.stroke();
+        }
+      }
+    }
+
+    /* draw + move particles */
     particles.forEach(p => {
+      /* mouse repel */
+      const mdx = p.x - mouse.x, mdy = p.y - mouse.y;
+      const mdist = Math.sqrt(mdx * mdx + mdy * mdy);
+      if (mdist < MOUSE_REPEL) {
+        const force = (MOUSE_REPEL - mdist) / MOUSE_REPEL * 0.6;
+        p.x += (mdx / mdist) * force;
+        p.y += (mdy / mdist) * force;
+      }
+
+      /* mouse attract lines */
+      if (mdist < 180) {
+        const alpha = (1 - mdist / 180) * 0.35;
+        ctx.beginPath();
+        ctx.moveTo(p.x, p.y);
+        ctx.lineTo(mouse.x, mouse.y);
+        ctx.strokeStyle = `rgba(${p.color},${alpha})`;
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+      }
+
+      /* twinkle */
+      const alpha = p.baseAlpha * (0.6 + 0.4 * Math.sin(frame * 0.025 + p.twinkleOffset));
+
       ctx.beginPath();
       ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(112,225,238,${p.alpha})`;
+      ctx.fillStyle = `rgba(${p.color},${alpha})`;
+      ctx.shadowBlur = p.r > 1.4 ? 8 : 0;
+      ctx.shadowColor = `rgba(${p.color},0.8)`;
       ctx.fill();
+      ctx.shadowBlur = 0;
+
       p.x += p.dx;
       p.y += p.dy;
       if (p.x < 0) p.x = W;
@@ -63,9 +119,21 @@ if (canvas) {
       if (p.y < 0) p.y = H;
       if (p.y > H) p.y = 0;
     });
-    requestAnimationFrame(drawParticles);
+
+    /* mouse glow dot */
+    if (mouse.x > 0) {
+      const g = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 60);
+      g.addColorStop(0, 'rgba(112,225,238,0.12)');
+      g.addColorStop(1, 'rgba(112,225,238,0)');
+      ctx.beginPath();
+      ctx.arc(mouse.x, mouse.y, 60, 0, Math.PI * 2);
+      ctx.fillStyle = g;
+      ctx.fill();
+    }
+
+    requestAnimationFrame(draw);
   }
-  drawParticles();
+  draw();
 }
 
 /* ── Scroll reveal ── */
