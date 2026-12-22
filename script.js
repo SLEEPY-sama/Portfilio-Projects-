@@ -266,3 +266,14 @@ document.querySelectorAll('.challenge-header').forEach(header => {
     if (!isOpen) item.classList.add('open');
   });
 });
+
+/* ── Unity WebGL game embed lazy load ── */
+const flipfallStart = document.getElementById('flipfall-start');
+if (flipfallStart) {
+  flipfallStart.addEventListener('click', () => {
+    const iframe = document.getElementById('flipfall-iframe');
+    const overlay = document.getElementById('flipfall-overlay');
+    iframe.src = iframe.dataset.src;
+    overlay.classList.add('hidden');
+  });
+}

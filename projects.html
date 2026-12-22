@@ -1199,6 +1199,7 @@
       <!-- Tabs -->
       <div class="modal-tabs">
         <button class="mtab active" data-tab="ir-overview">Overview</button>
+        <button class="mtab" data-tab="ir-play">&#x1F3AE; Play Game</button>
         <button class="mtab" data-tab="ir-screenshots">Screenshots</button>
         <button class="mtab" data-tab="ir-architecture">Architecture</button>
         <button class="mtab" data-tab="ir-challenges">Challenges</button>
@@ -1261,6 +1262,34 @@
             <h4>Meme Reactions</h4>
             <p>Performance-based meme-inspired reactions add personality to the arcade experience, making deaths and close calls more entertaining.</p>
           </div>
+        </div>
+      </div>
+
+      <!-- Play -->
+      <div class="modal-tab-content" data-content="ir-play">
+        <p class="modal-section-label">PLAY IN BROWSER</p>
+        <div class="game-embed-wrap">
+          <iframe
+            id="flipfall-iframe"
+            src=""
+            data-src="assets/flipfall-build/index.html"
+            class="game-embed"
+            allowfullscreen
+            title="Flipfall: Yami"
+          ></iframe>
+          <div class="game-embed-overlay" id="flipfall-overlay">
+            <div class="game-embed-start">
+              <div class="game-start-icon">▶</div>
+              <h3>Flipfall: Yami</h3>
+              <p>Click to load and play in browser</p>
+              <button class="button primary" id="flipfall-start">Load Game <span>▶</span></button>
+              <a class="button secondary" href="https://sleepygod17.itch.io/flipfall" target="_blank" rel="noopener">Play on itch.io <span>↗</span></a>
+            </div>
+          </div>
+        </div>
+        <div class="game-embed-controls">
+          <span><i class="bx bx-keyboard"></i> Spacebar / Click / Tap — Flip Gravity</span>
+          <a class="text-link" href="https://sleepygod17.itch.io/flipfall" target="_blank" rel="noopener">Open on itch.io <b>↗</b></a>
         </div>
       </div>
 
@@ -1397,7 +1426,7 @@
         </div>
         <p class="modal-section-label" style="margin-top:28px">LINKS</p>
         <div class="related-projects">
-          <a class="related-item glass text-link" href="https://sleepygod17.itch.io" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
+          <a class="related-item glass text-link" href="https://sleepygod17.itch.io/flipfall" target="_blank" rel="noopener">Play on itch.io <b>↗</b></a>
         </div>
       </div>
 
